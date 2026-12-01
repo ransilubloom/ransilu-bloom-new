@@ -1,0 +1,22 @@
+DREAMORA — Flat Vector Logo Set
+Included: horizontal, stacked, round sticker, oval sticker, mini symbol.
+Each has: color, reversed, emerald one-colour, all-white variants.
+Each artwork is exported as SVG (all lettering converted to paths), transparent PNG (2000 px longest side), and vector PDF.
+No embedded raster images. SVG files are designed to remain compact.
+
+IMPORTANT TYPEFACE PRODUCTION NOTE:
+The requested Playfair Display SemiBold and Montserrat Medium font binaries were not available in this execution environment.
+To avoid falsely claiming exact font use, the current vector artwork uses locally available GFS Didot Bold as a close high-contrast serif substitute for the wordmark and Inter Medium as a geometric sans substitute for the slogan. All text is converted to outlines.
+If exact compliance with the supplied brief is mandatory, replace the wordmark and slogan outlines using the official Playfair Display SemiBold and Montserrat Medium font files before approving the master artwork.
+Google Fonts lists Playfair Display and Montserrat under the SIL Open Font License (OFL); retain the relevant OFL notices if distributing font binaries.
+Palette:
+Deep Emerald Green #064E3B
+Champagne Gold #C8A96A
+Elegant Pink #D98FA3
+Ivory #F8F5EE
+Black #111111
+White #FFFFFF
+Slogan: BLOOMS OF HAPPINESS (main logo only)
+Sinhala brand name: ඩ්‍රීමෝරා
+Trademark/domain/Facebook availability: NOT CHECKED.
+25 mm sticker and 32x32 px symbol still require physical/device proof testing before production approval.

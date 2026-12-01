@@ -1,0 +1,232 @@
+{
+ "categories": [
+  {
+   "slug": "flower-bouquets",
+   "si": "මල් බොකේ",
+   "en": "Flower Bouquets",
+   "sortOrder": 10
+  },
+  {
+   "slug": "flower-arrangements",
+   "si": "මල් සැකසුම්",
+   "en": "Flower Arrangements",
+   "sortOrder": 20
+  },
+  {
+   "slug": "single-flowers-bunches",
+   "si": "තනි මල් සහ මල් මිටි",
+   "en": "Single Flowers & Bunches",
+   "sortOrder": 30
+  },
+  {
+   "slug": "wedding-event-flowers",
+   "si": "මංගල සහ උත්සව මල්",
+   "en": "Wedding & Event Flowers",
+   "sortOrder": 40
+  },
+  {
+   "slug": "sympathy-condolence",
+   "si": "ශෝක අවස්ථා සඳහා මල්",
+   "en": "Sympathy & Condolence",
+   "sortOrder": 50
+  },
+  {
+   "slug": "gift-sets-hampers",
+   "si": "මල් තෑගි කට්ටල",
+   "en": "Flower Gift Sets & Hampers",
+   "sortOrder": 60
+  },
+  {
+   "slug": "garlands-traditional",
+   "si": "මල් මාලා සහ සාම්ප්‍රදායික මල්",
+   "en": "Garlands & Traditional Flowers",
+   "sortOrder": 70
+  },
+  {
+   "slug": "seasonal-special",
+   "si": "විශේෂ දින සහ උත්සව එකතු",
+   "en": "Seasonal & Special Collections",
+   "sortOrder": 80
+  },
+  {
+   "slug": "custom-orders",
+   "si": "පාරිභෝගික ඉල්ලීම අනුව සකස් කරන මල්",
+   "en": "Custom Orders",
+   "sortOrder": 90
+  }
+ ],
+ "occasions": [
+  {
+   "slug": "birthday",
+   "si": "උපන්දිනය",
+   "en": "Birthday",
+   "sortOrder": 10
+  },
+  {
+   "slug": "anniversary",
+   "si": "සංවත්සරය",
+   "en": "Anniversary",
+   "sortOrder": 20
+  },
+  {
+   "slug": "graduation",
+   "si": "උපාධි ප්‍රදානය",
+   "en": "Graduation",
+   "sortOrder": 30
+  },
+  {
+   "slug": "love-romance",
+   "si": "ආදරය සහ රොමැන්ස්",
+   "en": "Love & Romance",
+   "sortOrder": 40
+  },
+  {
+   "slug": "congratulations",
+   "si": "සුබ පැතුම්",
+   "en": "Congratulations",
+   "sortOrder": 50
+  },
+  {
+   "slug": "thank-you",
+   "si": "ස්තූතියි",
+   "en": "Thank You",
+   "sortOrder": 60
+  },
+  {
+   "slug": "get-well-soon",
+   "si": "ඉක්මන් සුවයක් ප්‍රාර්ථනා",
+   "en": "Get Well Soon",
+   "sortOrder": 70
+  },
+  {
+   "slug": "new-baby",
+   "si": "අලුත උපන් බිළිඳා",
+   "en": "New Baby",
+   "sortOrder": 80
+  },
+  {
+   "slug": "sympathy",
+   "si": "ශෝක අවස්ථා",
+   "en": "Sympathy",
+   "sortOrder": 90
+  },
+  {
+   "slug": "wedding",
+   "si": "මංගල උත්සව",
+   "en": "Wedding",
+   "sortOrder": 100
+  },
+  {
+   "slug": "housewarming",
+   "si": "ගෙවල් ඇතුල්වීම",
+   "en": "Housewarming",
+   "sortOrder": 110
+  },
+  {
+   "slug": "religious-cultural",
+   "si": "ආගමික සහ සංස්කෘතික උත්සව",
+   "en": "Religious & Cultural Events",
+   "sortOrder": 120
+  }
+ ],
+ "flowerTypes": [
+  {
+   "slug": "roses",
+   "si": "රෝස",
+   "en": "Roses",
+   "sortOrder": 10
+  },
+  {
+   "slug": "lilies",
+   "si": "ලිලී",
+   "en": "Lilies",
+   "sortOrder": 20
+  },
+  {
+   "slug": "gerbera",
+   "si": "ජර්බෙරා",
+   "en": "Gerbera",
+   "sortOrder": 30
+  },
+  {
+   "slug": "chrysanthemums",
+   "si": "ක්‍රිසැන්තමම්",
+   "en": "Chrysanthemums",
+   "sortOrder": 40
+  },
+  {
+   "slug": "carnations",
+   "si": "කානේෂන්",
+   "en": "Carnations",
+   "sortOrder": 50
+  },
+  {
+   "slug": "orchids",
+   "si": "ඕකිඩ්",
+   "en": "Orchids",
+   "sortOrder": 60
+  },
+  {
+   "slug": "tulips",
+   "si": "ටියුලිප්",
+   "en": "Tulips",
+   "sortOrder": 70
+  },
+  {
+   "slug": "mixed-flowers",
+   "si": "මිශ්‍ර මල්",
+   "en": "Mixed Flowers",
+   "sortOrder": 80
+  }
+ ],
+ "colors": [
+  {
+   "slug": "red",
+   "si": "රතු",
+   "en": "Red",
+   "sortOrder": 10
+  },
+  {
+   "slug": "pink",
+   "si": "රෝස",
+   "en": "Pink",
+   "sortOrder": 20
+  },
+  {
+   "slug": "white",
+   "si": "සුදු",
+   "en": "White",
+   "sortOrder": 30
+  },
+  {
+   "slug": "yellow",
+   "si": "කහ",
+   "en": "Yellow",
+   "sortOrder": 40
+  },
+  {
+   "slug": "peach",
+   "si": "පීච්",
+   "en": "Peach",
+   "sortOrder": 50
+  },
+  {
+   "slug": "orange",
+   "si": "තැඹිලි",
+   "en": "Orange",
+   "sortOrder": 60
+  },
+  {
+   "slug": "purple",
+   "si": "දම්",
+   "en": "Purple",
+   "sortOrder": 70
+  },
+  {
+   "slug": "cream",
+   "si": "ක්‍රීම්",
+   "en": "Cream",
+   "sortOrder": 80
+  }
+ ]
+}
