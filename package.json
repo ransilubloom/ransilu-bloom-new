@@ -1,0 +1,36 @@
+{
+  "name": "dreamora-r1",
+  "version": "0.15.0",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build-site.mjs",
+    "preview": "node scripts/serve-out.mjs",
+    "deploy": "npm run build && npx wrangler deploy",
+    "test": "node --experimental-strip-types --no-warnings --test tests/builder.test.mjs tests/auth.test.mjs tests/db.test.mjs tests/api.test.mjs tests/server.test.mjs tests/admin-ui.test.mjs tests/catalog.test.mjs tests/filter.test.mjs tests/ui-render.test.mjs tests/images.test.mjs tests/seo.test.mjs tests/migrate.test.mjs tests/export.test.mjs tests/setup.test.mjs tests/reset-mfa.test.mjs tests/lang-path.test.mjs tests/build-site.test.mjs tests/public-pages.test.mjs tests/wa-search.test.mjs",
+    "admin": "node --experimental-strip-types server/index.ts",
+    "catalog:init": "node --experimental-strip-types --no-warnings scripts/catalog.mjs init",
+    "catalog:sample": "node --experimental-strip-types --no-warnings scripts/catalog.mjs sample",
+    "catalog:sync": "node --experimental-strip-types --no-warnings scripts/catalog.mjs sync",
+    "prebuild": "node --experimental-strip-types --no-warnings scripts/catalog.mjs prebuild",
+    "db:migrate": "node --experimental-strip-types --no-warnings scripts/migrate.mjs",
+    "admin:reset-mfa": "node --experimental-strip-types --no-warnings scripts/reset-mfa.mjs",
+    "export": "node --experimental-strip-types --no-warnings scripts/export.mjs",
+    "backup": "bash scripts/backup.sh"
+  },
+  "dependencies": {
+    "pg": "^8.13.0",
+    "sharp": "^0.35.4"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "typescript": "^5.7.3",
+    "@types/node": "^22.13.0",
+    "@types/react": "^19.0.8",
+    "@types/react-dom": "^19.0.3"
+  },
+  "engines": {
+    "node": ">=22.6"
+  }
+}

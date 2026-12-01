@@ -1,0 +1,6 @@
+{
+  // Cloudflare Workers "static assets" deployment of the ./out folder (free workers.dev address; add your domain later).
+  "name": "dreamora",
+  "compatibility_date": "2026-11-01",
+  "assets": { "directory": "./out", "not_found_handling": "404-page" }
+}

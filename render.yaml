@@ -1,0 +1,20 @@
+# Render Blueprint for the ADMIN server only (owner use). The public website is on Cloudflare, the database on Neon.
+# Secrets are never written here: Render asks for them (sync: false). Check Render's current free-plan terms first.
+services:
+  - type: web
+    name: dreamora-admin
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: npm install --omit=dev
+    startCommand: npm run admin
+    healthCheckPath: /healthz
+    envVars:
+      - { key: NODE_VERSION, value: "22" }
+      - { key: NODE_ENV, value: production }
+      - { key: TRUST_PROXY, value: "1" }
+      - { key: DATABASE_URL, sync: false }        # Neon connection string (…?sslmode=require)
+      - { key: ADMIN_SECRET_KEY, sync: false }    # 32 random bytes, base64 (see ADMIN_SERVER.md)
+      - { key: ADMIN_ORIGIN, sync: false }        # e.g. https://dreamora-admin.onrender.com  (exact, https)
+      - { key: BOOTSTRAP_TOKEN, sync: false }     # only for the first-owner setup; DELETE it afterwards
+      - { key: DEPLOY_HOOK_URL, sync: false }     # optional: a build hook that rebuilds the public site
