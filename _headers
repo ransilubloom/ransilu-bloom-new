@@ -1,0 +1,20 @@
+# Cloudflare static-assets response headers (https://developers.cloudflare.com/workers/static-assets/headers/).
+# Applies to every file of the public website. Verified in headless Chromium against the built site (tests/site-browser.mjs); still check the live site's browser console
+# and https://securityheaders.com after the first deployment.
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()
+  Cross-Origin-Opener-Policy: same-origin
+  Strict-Transport-Security: max-age=31536000
+  # No inline scripts or styles anywhere: the build writes one external JS file and one external CSS file (script-src / style-src 'self' only).
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; form-action 'none'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'
+
+# built files are fingerprinted (name changes with content): cache for a year
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# owner photos have random one-time names (never reused): cache for a year
+/img/*
+  Cache-Control: public, max-age=31536000, immutable
